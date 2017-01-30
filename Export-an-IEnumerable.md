@@ -1,7 +1,3 @@
-#Export IEnumerable
-
----
-
 ## Example #1:
 A very basic demonstration.
 ```csharp
@@ -37,7 +33,7 @@ var data = new[]
 	new { TextValue = "Text #4", DateValue = DateTime.Now, DoubleValue = 10.4, IntValue = 4}
 };
 
-//create and customize the document
+//configure the exporter
 var exporter = EnumerableExporter.Create(data)
 	.TextFormatFor(n => n.TextValue, "Prefix: {0}")
 	.NumberFormatFor(n => n.DateValue, "yyyy-MM-dd")

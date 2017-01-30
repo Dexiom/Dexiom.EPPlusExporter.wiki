@@ -1,3 +1,5 @@
 Welcome to the Dexiom.EPPlusExporter wiki!
 
-* [Usage Examples](https://github.com/Dexiom/Dexiom.EPPlusExporter)
+* [Getting Started](https://github.com/Dexiom/Dexiom.EPPlusExporter)
+* [Examples: IEnumerable, IList, etc.](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
+* [Examples: Object, class, struc, etc.](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)

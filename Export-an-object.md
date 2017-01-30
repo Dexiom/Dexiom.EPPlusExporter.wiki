@@ -1,7 +1,3 @@
-#Export object (class, struct, anonymous, etc.)
-
----
-
 ## Example #1:
 A very basic demonstration.
 ```csharp

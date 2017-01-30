@@ -1,4 +1,4 @@
-#Export IEnumerable
+#Export object (class, struct, anonymous, etc.)
 
 ---
 

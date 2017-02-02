@@ -14,7 +14,7 @@ var data = new[]
 var excelPackage = EnumerableExporter.Create(data).CreateExcelPackage();
 
 //save it!
-excelPackage.SaveAs(new FileInfo($"example1.xlsx"));
+excelPackage.SaveAs(new FileInfo("example1.xlsx"));
 ```
 ### Output:
 ![Enumerable1](https://github.com/Dexiom/Dexiom.EPPlusExporter/raw/master/Docs/screenshots/Enumerable1.png)
@@ -47,7 +47,7 @@ exporter.TableStyle = TableStyles.Medium2; //set table style
 var excelPackage = exporter.CreateExcelPackage();
 
 //same it!
-excelPackage.SaveAs(new FileInfo($"example2.xlsx"));
+excelPackage.SaveAs(new FileInfo("example2.xlsx"));
 ```
 ### Output:
 ![Enumerable2](https://github.com/Dexiom/Dexiom.EPPlusExporter/raw/master/Docs/screenshots/Enumerable2.png)

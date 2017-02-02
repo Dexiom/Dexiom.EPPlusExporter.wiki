@@ -8,7 +8,7 @@ var data = new { TextValue = "Text #1", DateValue = DateTime.Now, DoubleValue = 
 var excelPackage = ObjectExporter.Create(data).CreateExcelPackage();
 
 //save it!
-excelPackage.SaveAs(new FileInfo($"example1.xlsx"));
+excelPackage.SaveAs(new FileInfo("example1.xlsx"));
 ```
 ### Output:
 ![Object1](https://github.com/Dexiom/Dexiom.EPPlusExporter/raw/master/Docs/screenshots/Object1.png)
@@ -35,7 +35,7 @@ exporter.TableStyle = TableStyles.Medium2; //set table style
 var excelPackage = exporter.CreateExcelPackage();
 
 //save it!
-excelPackage.SaveAs(new FileInfo($"example2.xlsx"));
+excelPackage.SaveAs(new FileInfo("example2.xlsx"));
 ```
 ### Output:
 ![Object2](https://github.com/Dexiom/Dexiom.EPPlusExporter/raw/master/Docs/screenshots/Object2.png)

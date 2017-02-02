@@ -1,6 +1,7 @@
 ##### Documentation
 * [Getting started](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Getting-Started)
-* Examples
- * [Export an IEnumerable](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
- * [Export an object](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
+* Working with:
+ * [IEnumerable](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
+ * [Anonymous](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
+ * [object](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
 

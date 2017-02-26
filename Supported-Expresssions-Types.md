@@ -17,12 +17,12 @@ var data = new[]
 
 //configure the exporter
 var exporter = EnumerableExporter.Create(data)
-	.NumberFormatFor(n => n.DateValue, "yyyy-mmm-dd") //using MemberExpression for single column
+	.NumberFormatFor(n => n.DateValue, "yyyy-mmm-dd") //MemberExpression for single column
 	.NumberFormatFor(n => new
 	{
 		n.DoubleValue,
 		n.IntValue
-	}, "0.00"); //using NewExpression to assign the same format to 2 columns
+	}, "0.00"); //NewExpression to assign the same format to 2 columns
 
 ```
 ### Output:

@@ -23,11 +23,11 @@ var excelPackage = EnumerableExporter.Create(employees)
 
 
 
-## Display / Ignore
-## NumberFormatFor
-## TextFormatFor
-## StyleFor
-## HeaderStyleFor
-## CustomizeTable
-## DefaultNumberFormat
-## ConditionalStyleFor
+### Display / Ignore
+### NumberFormatFor
+### TextFormatFor
+### StyleFor
+### HeaderStyleFor
+### CustomizeTable
+### DefaultNumberFormat
+### ConditionalStyleFor

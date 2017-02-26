@@ -14,5 +14,5 @@
  * DefaultNumberFormat
  * ConditionalStyleFor
 * Goodies
- * Expressions
+ * [Expressions] (wiki/Expresssions)
  * DisplayNameAttribute

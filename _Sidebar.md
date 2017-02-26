@@ -14,5 +14,5 @@
  * DefaultNumberFormat
  * ConditionalStyleFor
 * Goodies
- * [Supported Expressions] (/Dexiom/Dexiom.EPPlusExporter/wiki/Supported-Expresssions-Types)
+ * [Supported Expressions] (/Dexiom/Dexiom.EPPlusExporter/wiki/Supported-Expresssion-Types)
  * DisplayNameAttribute

@@ -7,13 +7,13 @@
 * [Customizations](/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations)
  * [Display] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#display)
  * [Ignore] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#ignore)
- * NumberFormatFor
- * TextFormatFor
- * StyleFor
- * HeaderStyleFor
- * CustomizeTable
- * DefaultNumberFormat
- * ConditionalStyleFor
+ * [NumberFormatFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#numberformatfor)
+ * [TextFormatFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#textformatfor)
+ * [StyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#stylefor)
+ * [HeaderStyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#headerstylefor)
+ * [CustomizeTable] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#customizetable)
+ * [DefaultNumberFormat] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#defaultnumberformat)
+ * [ConditionalStyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#conditionalstylefor)
 * Goodies
  * [Supported Expressions] (/Dexiom/Dexiom.EPPlusExporter/wiki/Supported-Expresssion-Types)
  * DisplayNameAttribute

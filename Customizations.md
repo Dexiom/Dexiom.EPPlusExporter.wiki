@@ -20,3 +20,14 @@ var excelPackage = EnumerableExporter.Create(employees)
  * **NumberFormatFor** is used to set a specific format (just like you would using Excel)
  * **TextFormatFor** is used to convert a value to text
  * **StyleFor** is used to alter the style for a specific column
+
+
+
+## Display / Ignore
+## NumberFormatFor
+## TextFormatFor
+## StyleFor
+## HeaderStyleFor
+## CustomizeTable
+## DefaultNumberFormat
+## ConditionalStyleFor

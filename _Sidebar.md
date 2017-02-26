@@ -5,7 +5,8 @@
  * [Anonymous Types](/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-Anonymous-Enumerable)
  * [object](/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
 * [Customizations](/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations)
- * Display / Ignore
+ * [Display] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#display)
+ * [Ignore] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#Ignore)
  * NumberFormatFor
  * TextFormatFor
  * StyleFor

@@ -1,4 +1,3 @@
-## Expression types
 To keep things simple and avoid code repetition, EPPlusExporter support both **MemberExpression** and **NewExpression**
 
 ```csharp

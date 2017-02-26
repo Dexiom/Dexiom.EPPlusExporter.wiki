@@ -1,10 +1,10 @@
 ##### Documentation
-* [Getting started](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Getting-Started)
+* [Getting started](/Dexiom/Dexiom.EPPlusExporter/wiki/Getting-Started)
 * Working with:
- * [IEnumerable](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
- * [Anonymous Types](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-Anonymous-Enumerable)
- * [object](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
-* [Customizations](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations)
+ * [IEnumerable](/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
+ * [Anonymous Types](/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-Anonymous-Enumerable)
+ * [object](/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
+* [Customizations](/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations)
  * Display / Ignore
  * NumberFormatFor
  * TextFormatFor
@@ -14,5 +14,5 @@
  * DefaultNumberFormat
  * ConditionalStyleFor
 * Goodies
- * [Expressions] (/wiki/Expresssions)
+ * [Expressions] (/Dexiom/Dexiom.EPPlusExporter/wiki/Expresssions)
  * DisplayNameAttribute

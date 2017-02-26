@@ -13,3 +13,5 @@
  * CustomizeTable
  * DefaultNumberFormat
  * ConditionalStyleFor
+* Goodies
+ * Expression handling

@@ -1,3 +1,58 @@
+Many customization can applied using the fluent interface.
+
+
+
+## Display
+**Display** is used to control visibility as well as the visual order of a specific property.
+Basically, if you need to quickly reorder the columns or only take a few of them, **Display** is what you are searching for.
+If this function is not called, all the public properties of the object will be exported to Excel.
+
+Here is an example:
+```csharp
+var data = new[]
+{
+	new { TextValue = "SomeText", DateValue = DateTime.Now, DoubleValue = 10.2, IntValue = 5}
+};
+```
+
+```csharp
+var excelWorksheet1 = EnumerableExporter.Create(data).CreateExcelPackage();
+
+//Output: TextValue, DateValue, DoubleValue, IntValue
+```
+
+```csharp
+var excelWorksheet2 = EnumerableExporter.Create(data)
+	.Display(n => new
+	{
+		n.DoubleValue, //first column
+		n.TextValue    //second column
+	})
+	.CreateExcelPackage();
+
+//Output: DoubleValue, TextValue
+
+```
+
+## Ignore
+Used to skip a column when generating the document. 
+**Ignore** will have precedence over the **Display* function.
+
+## NumberFormatFor
+Used to set a specific format (just like you would using Excel)
+
+## TextFormatFor
+Used to convert a value to text.
+
+## StyleFor
+Used to alter the style for a specific column
+## HeaderStyleFor
+## CustomizeTable
+## DefaultNumberFormat
+Used to specify a default display format for a specific type.
+## ConditionalStyleFor
+
+
 Quick customization can be accomplished by using the fluent interface like this:
 
 ```csharp
@@ -13,21 +68,3 @@ var excelPackage = EnumerableExporter.Create(employees)
 	}) //the cells in this columns now have a gradiant background
 	.CreateExcelPackage();
 ```
-
-* Available customizations:
- * **Ignore** is used to skip a column when generating the document
- * **DefaultNumberFormat** is used to specify a default display format for a specific type
- * **NumberFormatFor** is used to set a specific format (just like you would using Excel)
- * **TextFormatFor** is used to convert a value to text
- * **StyleFor** is used to alter the style for a specific column
-
-
-
-### Display / Ignore
-### NumberFormatFor
-### TextFormatFor
-### StyleFor
-### HeaderStyleFor
-### CustomizeTable
-### DefaultNumberFormat
-### ConditionalStyleFor

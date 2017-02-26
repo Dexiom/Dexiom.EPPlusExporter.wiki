@@ -4,7 +4,7 @@
  * [IEnumerable](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-IEnumerable)
  * [Anonymous Types](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-Anonymous-Enumerable)
  * [object](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Export-an-object)
-* Fluent Interface
+* [Customizations](https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations)
  * Display / Ignore
  * NumberFormatFor
  * TextFormatFor

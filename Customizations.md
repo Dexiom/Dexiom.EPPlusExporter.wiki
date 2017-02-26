@@ -35,8 +35,8 @@ var excelWorksheet2 = EnumerableExporter.Create(data)
 ```
 
 ## Ignore
-Used to skip a column when generating the document. 
-**Ignore** will have precedence over the **Display* function.
+Used to skip/ignore one or many columns when generating the document. 
+**Ignore** will have precedence over the **Display** function.
 
 Here is an example:
 ```csharp

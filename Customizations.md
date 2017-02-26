@@ -38,6 +38,24 @@ var excelWorksheet2 = EnumerableExporter.Create(data)
 Used to skip a column when generating the document. 
 **Ignore** will have precedence over the **Display* function.
 
+Here is an example:
+```csharp
+var data = new[]
+{
+	new { TextValue = "SomeText", DateValue = DateTime.Now, DoubleValue = 10.2, IntValue = 5}
+};
+
+var excelWorksheet2 = EnumerableExporter.Create(data)
+	.Ignore(n => new
+	{
+		n.TextValue,
+		n.DoubleValue
+	})
+	.CreateExcelPackage();
+
+//Output: DateValue, IntValue
+
+```
 ## NumberFormatFor
 Used to set a specific format (just like you would using Excel)
 

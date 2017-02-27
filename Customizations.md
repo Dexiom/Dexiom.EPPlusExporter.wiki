@@ -57,17 +57,36 @@ var excelWorksheet2 = EnumerableExporter.Create(data)
 ## NumberFormatFor
 Used to set a specific format (just like you would using Excel)
 
+Example:
+```csharp
+var data = new[]
+{
+	new { TextValue = "SomeText", DateValue = DateTime.Now, DoubleValue = 10.2, IntValue = 5}
+};
+
+var excelWorksheet2 = EnumerableExporter.Create(data)
+	.NumberFormatFor(n => n.DateValue, "yyyy-MM-dd HH:mm")
+	.NumberFormatFor(n => n.DoubleValue, "0.00 $")
+	.NumberFormatFor(n => n.IntValue, "00")
+	.CreateExcelPackage();
+```
+
 ## TextFormatFor
 Used to convert a value to text.
 
 ## StyleFor
-Used to alter the style for a specific column
+Used to alter the style of a specific column.
+
 ## HeaderStyleFor
+Used to alter the header style of a specific column.
+
 ## CustomizeTable
+
 ## DefaultNumberFormat
 Used to specify a default display format for a specific type.
-## ConditionalStyleFor
 
+## ConditionalStyleFor
+...
 
 Quick customization can be accomplished by using the fluent interface like this:
 

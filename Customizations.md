@@ -7,7 +7,7 @@ Many customization can applied using the fluent interface.
 Basically, if you need to quickly reorder the columns or only take a few of them, **Display** is what you are searching for.
 If this function is not called, all the public properties of the object will be exported to Excel.
 
-Here is an example:
+Example:
 ```csharp
 var data = new[]
 {
@@ -31,14 +31,13 @@ var excelWorksheet2 = EnumerableExporter.Create(data)
 	.CreateExcelPackage();
 
 //Output: DoubleValue, TextValue
-
 ```
 
 ## Ignore
 Used to skip/ignore one or many columns when generating the document. 
 **Ignore** will have precedence over the **Display** function.
 
-Here is an example:
+Example:
 ```csharp
 var data = new[]
 {
@@ -54,7 +53,6 @@ var excelWorksheet2 = EnumerableExporter.Create(data)
 	.CreateExcelPackage();
 
 //Output: DateValue, IntValue
-
 ```
 ## NumberFormatFor
 Used to set a specific format (just like you would using Excel)

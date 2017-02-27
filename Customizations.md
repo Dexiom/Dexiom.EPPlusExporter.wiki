@@ -44,7 +44,7 @@ var data = new[]
 	new { TextValue = "SomeText", DateValue = DateTime.Now, DoubleValue = 10.2, IntValue = 5}
 };
 
-var excelWorksheet2 = EnumerableExporter.Create(data)
+var excelWorksheet = EnumerableExporter.Create(data)
 	.Ignore(n => new
 	{
 		n.TextValue,
@@ -64,7 +64,7 @@ var data = new[]
 	new { TextValue = "SomeText", DateValue = DateTime.Now, DoubleValue = 10.2, IntValue = 5}
 };
 
-var excelWorksheet2 = EnumerableExporter.Create(data)
+var excelWorksheet = EnumerableExporter.Create(data)
 	.NumberFormatFor(n => n.DateValue, "yyyy-MM-dd HH:mm")
 	.NumberFormatFor(n => n.DoubleValue, "0.00 $")
 	.NumberFormatFor(n => n.IntValue, "00")

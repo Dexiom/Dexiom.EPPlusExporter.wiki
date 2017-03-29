@@ -10,7 +10,7 @@
  * [NumberFormatFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#numberformatfor)
  * [TextFormatFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#textformatfor)
  * [StyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#stylefor)
- * [HeaderStyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#headerstylefor)
+ * [HeaderStyleFor] (https://github.com/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#headerstylefor)
  * [CustomizeTable] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#customizetable)
  * [DefaultNumberFormat] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#defaultnumberformat)
  * [ConditionalStyleFor] (/Dexiom/Dexiom.EPPlusExporter/wiki/Customizations#conditionalstylefor)
